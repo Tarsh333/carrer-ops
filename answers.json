@@ -1,0 +1,73 @@
+{
+  "candidate": {
+    "full_name": "Parna Banerjee",
+    "email": "parnabanerje22@gmail.com",
+    "location": "Bangalore, India",
+    "phone": "+91 7485048371",
+    "linkedin": "linkedin.com/in/parna-banerjee-42820a302",
+    "github": "github.com/parna-banerjee",
+    "years_of_experience": 0
+  },
+  "target_roles": [
+    "Software Engineer (New Grad)",
+    "Backend Engineer",
+    "Full Stack Engineer",
+    "SDE-1"
+  ],
+  "spend_tier": "standard",
+  "cv": { "max_pages": 1 },
+  "archetypes": [
+    { "name": "Backend Engineer (Java/Spring, Node.js)", "level": "Entry / New Grad / SDE-1", "fit": "primary" },
+    { "name": "Full Stack Engineer (React + Node.js)", "level": "Entry / New Grad", "fit": "primary" },
+    { "name": "Software Engineer - AI/LLM integration", "level": "Entry", "fit": "secondary" }
+  ],
+  "narrative": {
+    "headline": "New-grad software engineer: full-stack (Java/Spring, Node.js, React) with hands-on LLM API integration",
+    "exit_story": "Final-year CS student (CGPA 8.8) with two SWE internships and production-style full-stack projects. Builds backend APIs, async job queues, and AI/OCR pipelines end to end.",
+    "superpowers": [
+      "Backend APIs in Java/Spring Boot and Node.js/Express",
+      "Async job queues with retries & backoff (BullMQ, Redis)",
+      "LLM/AI integration (Claude & Gemini APIs, vision-OCR pipelines)",
+      "Full-stack delivery (React/Next.js + PostgreSQL/MySQL)"
+    ],
+    "proof_points": [
+      { "name": "AutoPulse AI (health-record platform)", "url": "github.com/parna-banerjee", "hero_metric": "Gemini vision-OCR ~95% field accuracy; upload processing 30s -> 300ms" },
+      { "name": "Email Scheduler (BullMQ/Redis/Elasticsearch)", "url": "github.com/parna-banerjee", "hero_metric": "Per-recipient delayed jobs, rate limiting, full-text search" },
+      { "name": "Enterprise Procurement System (Infosys)", "url": "", "hero_metric": "15+ REST APIs, 3 role-based portals" }
+    ]
+  },
+  "compensation": {
+    "target_range": "INR 8-18 LPA",
+    "currency": "INR",
+    "minimum": "INR 6 LPA",
+    "location_flexibility": "Bangalore-based; open to remote, hybrid, or relocation"
+  },
+  "location": {
+    "country": "India",
+    "city": "Bangalore",
+    "timezone": "IST",
+    "visa_status": "Indian citizen; authorized to work in India (no sponsorship needed)",
+    "authorized_in": ["India"],
+    "needs_sponsorship": false
+  },
+  "portals": {
+    "positive": [
+      "Software Engineer",
+      "Backend Engineer",
+      "Full Stack",
+      "SDE",
+      "Software Developer"
+    ],
+    "negative": [
+      "Senior",
+      "Staff",
+      "Principal",
+      "Lead",
+      "Manager",
+      "Director"
+    ],
+    "countries": ["India"],
+    "cities": ["Bangalore", "Bengaluru"],
+    "max_posting_age_days": 30
+  }
+}
