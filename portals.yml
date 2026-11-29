@@ -761,22 +761,21 @@ title_filter:
     - "SDE"
     - "Software Developer"
   negative:
-    # [CUSTOMIZE] Add keywords for roles you want to exclude
-    - "Junior"
-    # Whole-word: a bare "Intern" is a substring, so it also rejected every
-    # "Internal" and "International" title and made the "Internal Tools"
-    # positive above unmatchable. The next two entries are the other half of
-    # that change, since anchoring stops "Intern" reaching the suffix forms the
-    # loose substring had been catching by accident. "Internship" stays a plain
-    # substring so it also covers "Internships" and "Internship Programme".
-    - "word:Intern"
-    - "word:Interns"
-    - "Internship"
-    # -- Engineering-specific negatives (only for engineering searches) --
-    # Remove these if you're targeting other professions - they're tech-stack
-    # filters for software engineering roles.
+    # [CUSTOMIZE for Parna] Exclude roles too senior for a new grad.
+    # NOTE: "Junior"/"Intern"/"Internship"/"Java" are intentionally NOT excluded —
+    # Parna is early-career (new grad / final-year student) and a Java developer.
+    - "Senior"
+    - "Sr."
+    - "Staff"
+    - "Principal"
+    - "Lead "
+    - "Manager"
+    - "Director"
+    - "Head of"
+    - "VP"
+    # -- Engineering-specific negatives: tech-stack mismatches for a
+    # Java/Node/React/TypeScript developer --
     - ".NET"
-    - "Java "
     - "iOS"
     - "Android"
     - "PHP"
